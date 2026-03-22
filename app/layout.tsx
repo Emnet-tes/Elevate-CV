@@ -9,25 +9,24 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Elevate CV Builder',
-  description: 'Create professional CVs with 100+ customizable templates. Fast, easy, and beautiful.',
-  generator: 'v0.app',
+  title: 'Elevate CV',
+  description: 'Create professional CVs with 30+ customizable templates. Fast, easy, and beautiful.',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
+        url: '/elevate.png',
         media: '(prefers-color-scheme: light)',
       },
       {
-        url: '/icon-dark-32x32.png',
+        url: '/elevate.png',
         media: '(prefers-color-scheme: dark)',
       },
       {
-        url: '/icon.svg',
+        url: '/elevate.png',
         type: 'image/svg+xml',
       },
     ],
-    apple: '/apple-icon.png',
+    apple: '/elevate.png',
   },
 }
 
