@@ -121,7 +121,7 @@ export default function TemplatesPage() {
           className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center will-change-transform transform-style-3d"
         >
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-black mb-8 tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-[#153d62] via-slate-700 to-[#4dbdb8] dark:from-white dark:via-white dark:to-[#4dbdb8] pb-2 leading-[0.95]">
-            Select an Architecture
+            Select an Template
           </h1>
           <p className="text-xl md:text-2xl text-slate-600 dark:text-slate-400 max-w-3xl mx-auto font-light leading-relaxed tracking-tight">
             Browse our collection of {allTemplates.length}+ precisely engineered CV templates. Rendered natively in React.
@@ -168,7 +168,7 @@ export default function TemplatesPage() {
                   className="text-center py-20 bg-white dark:bg-white/[0.02] rounded-3xl border border-dashed border-slate-300 dark:border-white/10 shadow-sm dark:shadow-none"
                 >
                   <p className="text-slate-500 dark:text-slate-400 text-lg mb-6 font-light">
-                    No architectures matched your parameters.
+                    No Templates matched your parameters.
                   </p>
                   <Button
                     onClick={() => {

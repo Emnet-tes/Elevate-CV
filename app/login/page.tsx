@@ -49,7 +49,7 @@ export default function LoginPage() {
             Welcome Back
           </h2>
           <p className="text-slate-500 dark:text-slate-400 text-center mb-10 text-sm">
-            Sign in to access your CV architectures
+            Sign in to access your CV Templates
           </p>
 
           <form onSubmit={handleLogin} className="space-y-4">
