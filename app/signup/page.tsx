@@ -106,7 +106,7 @@ export default function SignUpPage() {
               </Link>
             </p>
             <Link href="/" className="text-sm font-medium text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300 transition-colors">
-              &larr; Return to Architect
+              &larr; Return to Dashboard
             </Link>
           </div>
         </div>

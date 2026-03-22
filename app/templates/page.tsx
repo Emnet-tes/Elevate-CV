@@ -86,7 +86,7 @@ export default function TemplatesPage() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex items-center justify-between">
           <Link href="/" className="hover:opacity-80 transition-opacity flex items-center gap-3">
-            <Image src="/elevate.png" alt="Elevate Logo" width={100} height={100} className="rounded-lg shadow-lg shadow-[#4dbdb8]/20" />
+            <img src="/elevate.png" alt="Elevate Logo" width={100} height={100} className="rounded-lg shadow-lg shadow-[#4dbdb8]/20" />
             <div className="text-2xl font-black tracking-tighter text-slate-900 dark:text-white">Elevate CV</div>
           </Link>
           <div className="flex items-center gap-4">

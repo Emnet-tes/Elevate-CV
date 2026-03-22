@@ -126,7 +126,7 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link href="/templates">
               <Button size="lg" className="bg-slate-900 hover:bg-slate-800 dark:bg-white dark:hover:bg-slate-200 text-white dark:text-black rounded-full px-8 h-14 text-base font-semibold group cursor-pointer transition-all hover:scale-105 active:scale-95 shadow-[0_0_40px_rgba(0,0,0,0.1)] dark:shadow-[0_0_40px_rgba(255,255,255,0.15)]">
-                Launch Architect <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                Launch Elevate <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
             </Link>
             <Link href="/builder">
@@ -201,7 +201,7 @@ export default function HomePage() {
         <div className="inline-block p-[2px] rounded-full bg-gradient-to-r from-[#4dbdb8] to-[#153d62] mb-10 overflow-hidden cursor-pointer hover:scale-110 transition-transform duration-500 active:scale-95 shadow-[0_0_60px_rgba(77,189,184,0.4)] will-change-transform">
           <Link href="/templates" className="block px-12 py-5 bg-white dark:bg-[#030712] rounded-full transition-colors duration-500">
             <span className="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-3 tracking-tight">
-              Launch Architect <ArrowRight className="w-6 h-6 text-[#4dbdb8]" />
+              Launch Elevate <ArrowRight className="w-6 h-6 text-[#4dbdb8]" />
             </span>
           </Link>
         </div>
